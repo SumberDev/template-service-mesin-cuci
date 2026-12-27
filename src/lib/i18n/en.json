@@ -1,0 +1,632 @@
+{
+  "brand": {
+    "name": "Giman",
+    "tag": "Washing machine repair"
+  },
+  "meta": {
+    "title": "Giman Service: washing machine repair at your door in Semarang",
+    "description": "Giman Service repairs top loading, front loading, and twin tub washing machines at your home in Semarang. Rp 50,000 inspection fee, written 30 day warranty, old parts handed back to you."
+  },
+  "lang": {
+    "switch": "Ganti bahasa ke Indonesia"
+  },
+  "theme": {
+    "toDark": "Switch to dark mode",
+    "toLight": "Switch to light mode"
+  },
+  "a11y": {
+    "skipToContent": "Skip to main content",
+    "toggleSidebar": "Show or hide the side menu",
+    "closeMenu": "Close menu",
+    "sidebar": "Side menu",
+    "mainNav": "Main navigation",
+    "breadcrumb": "Breadcrumb",
+    "notifications": "Notifications"
+  },
+  "nav": {
+    "kokpit": "Cockpit",
+    "lapangan": "Field",
+    "gudang": "Stock and rates",
+    "settings": "Settings",
+    "dashboard": "Overview",
+    "orders": "Service Calls",
+    "units": "Unit History",
+    "parts": "Part Stock",
+    "tarif": "Rate Card",
+    "profile": "Business profile",
+    "home": "Home"
+  },
+  "navbar": {
+    "logout": "Log out"
+  },
+  "action": {
+    "save": "Save",
+    "saveChanges": "Save changes",
+    "cancel": "Cancel",
+    "close": "Close",
+    "edit": "Edit",
+    "delete": "Delete",
+    "back": "Back",
+    "next": "Next"
+  },
+  "confirm": {
+    "deleteTitle": "Delete this entry?",
+    "deleteText": "{item} will be removed from the list. This cannot be undone."
+  },
+  "toast": {
+    "saved": "Changes saved.",
+    "created": "New entry added.",
+    "updated": "Entry updated.",
+    "deleted": "Entry deleted."
+  },
+  "validation": {
+    "required": "Required.",
+    "email": "Enter a valid email address.",
+    "phone": "Enter a valid mobile number, e.g. 0812-3300-2811.",
+    "minPassword": "At least {min} characters.",
+    "positive": "Enter a number above zero.",
+    "agree": "You need to accept the terms of use."
+  },
+  "form": {
+    "email": "Email",
+    "password": "Password",
+    "phone": "Mobile number",
+    "address": "Address",
+    "showPassword": "Show password",
+    "hidePassword": "Hide password"
+  },
+  "table": {
+    "search": "Search",
+    "empty": "No matching entries yet.",
+    "actions": "Actions",
+    "pagination": "Table pages",
+    "prev": "Previous page",
+    "next": "Next page",
+    "showing": "Showing {from}-{to} of {total}",
+    "na": "n/a"
+  },
+  "status": {
+    "baru": "New",
+    "dijadwalkan": "Scheduled",
+    "dikerjakan": "In progress",
+    "selesai": "Done",
+    "batal": "Cancelled"
+  },
+  "machine": {
+    "top": "Top loading",
+    "front": "Front loading",
+    "twin": "Twin tub",
+    "kg": "{n} kg"
+  },
+  "kode": {
+    "title": "Fault codes",
+    "E11": "No water in",
+    "E21": "Water won't drain",
+    "E31": "Won't spin",
+    "E41": "Door won't lock",
+    "E51": "Leaking",
+    "E61": "Control board error"
+  },
+  "l": {
+    "nav": {
+      "promise": "Promises",
+      "price": "Rates",
+      "reviews": "Reviews",
+      "location": "Location",
+      "faq": "FAQ",
+      "cta": "Call a technician",
+      "ctaShort": "Call",
+      "staff": "Staff login"
+    },
+    "hero": {
+      "plate": "Plate 01 · Giman Service",
+      "since": "Open since 2011, Semarang",
+      "kicker": "Washing machine repair at your door",
+      "h1a": "Old parts",
+      "h1b": "go back in your hands.",
+      "visual": "A service slip made of curved paper, following the cursor",
+      "lead": "Giman Service repairs top loading, front loading, and twin tub washing machines at your home in Semarang and around. Any motor, belt, or pump we replace is handed to you when we finish, with the slip number on the bag.",
+      "cta": "Call a technician",
+      "cta2": "See the rates",
+      "strip": {
+        "hours": "Monday to Saturday, from 07.30",
+        "check": "Rp 50,000 inspection, deducted if you go ahead",
+        "warranty": "30 day warranty written on the slip"
+      }
+    },
+    "promise": {
+      "plate": "Plate 02 · Workshop promises",
+      "title": "Six habits we",
+      "titleEm": "write on the slip.",
+      "prev": "Previous promise",
+      "next": "Next promise",
+      "rail": "List of workshop promises. Swipe sideways or use the left and right arrow keys.",
+      "items": [
+        {
+          "title": "Old parts bagged, numbered, handed over.",
+          "text": "The motor, belt, or pump we replace goes into a bag with the slip number. Take it home or bin it, your call.",
+          "alt": "Close-up of worn metal gears in black and white"
+        },
+        {
+          "title": "The inspection fee is said before the first screwdriver.",
+          "text": "Rp 50,000, deducted from the repair if you go ahead. If the machine is better replaced, we tell you plainly.",
+          "alt": "Front loading washing machine with the door open and a towel in the drum"
+        },
+        {
+          "title": "Floor covered with a tarp before the machine moves.",
+          "text": "There is always leftover water in the hoses. We bring our own tarp and rags, so your floor stays dry.",
+          "alt": "Front loading washing machine drum filled with towels"
+        },
+        {
+          "title": "30 day warranty, written on the slip.",
+          "text": "Not a spoken promise. The end date is typed on the same slip as the price.",
+          "alt": "Slip with a 30 day warranty stamp"
+        },
+        {
+          "title": "Genuine or standard part, we say which.",
+          "text": "Both exist, prices are listed separately, and you choose.",
+          "alt": "A mechanic turning a large bolt with a wrench beside an old machine"
+        },
+        {
+          "title": "One full cycle runs before we leave.",
+          "text": "Wash, rinse, spin. We wait until the water drains and the drum stops without odd noises.",
+          "alt": "Washing machine drum spinning, labelled wash, rinse, spin"
+        }
+      ]
+    },
+    "price": {
+      "plate": "Plate 03 · Rates",
+      "title": "Rates are written before we open the machine, not after.",
+      "tabs": "Choose the machine type",
+      "note": "Prices include labour and a standard part. Genuine factory parts cost more and we say so before fitting.",
+      "zones": "Travel fee",
+      "zoneA": "Within 5 km: Gajahmungkur, Candisari, central Semarang",
+      "zoneB": "5 to 10 km: Banyumanik, Ngaliyan, Tembalang",
+      "zoneC": "10 to 20 km: Ungaran, Mijen, Demak town",
+      "zoneNote": "Two machines in one visit pay the travel fee once."
+    },
+    "reviews": {
+      "plate": "Plate 04 · Customers say",
+      "title": "Customer reviews",
+      "photoAlt": "Coin laundry machines in a row, one of the doors open",
+      "photoCap": "We also visit boarding houses and coin laundries, as long as there is a socket and room to stand.",
+      "items": [
+        {
+          "quote": "They gave me the old motor in a plastic bag with the slip number on it. First repairman who ever did that.",
+          "name": "Bu Ratna",
+          "meta": "Top loading 8 kg, Pedurungan",
+          "kode": "E31"
+        },
+        {
+          "quote": "The door seal had a small tear. Pak Wawan showed me the tear first, then replaced it. The price matched what they quoted on the phone.",
+          "name": "Pak Hendra",
+          "meta": "Front loading 7 kg, Banyumanik",
+          "kode": "E51"
+        },
+        {
+          "quote": "Our boarding house has a twin tub and the drain clogged every month. Now they clean the hose and test it until dry before leaving.",
+          "name": "Ibu Intan",
+          "meta": "12 room boarding house, Tembalang",
+          "kode": "E21"
+        }
+      ]
+    },
+    "form": {
+      "plate": "Plate 05 · Call a technician",
+      "title": "Write the problem, we call back within one working hour.",
+      "name": "Name",
+      "phone": "Mobile number",
+      "address": "Full address",
+      "type": "Machine type",
+      "kode": "Problem",
+      "slot": {
+        "label": "When can the technician come",
+        "today": "Today, afternoon",
+        "tomorrow": "Tomorrow morning",
+        "saturday": "This Saturday"
+      },
+      "submit": "Send request",
+      "demo": "This is a demo, nothing is sent anywhere.",
+      "sticker": "Machine running normally again, old part in your hands.",
+      "toast": "Request sent (demo).",
+      "doneTitle": "Request received",
+      "doneText": "The technician will call {phone} to confirm the schedule: {slot}. The Rp 50,000 inspection fee is only charged after the machine is checked. This is a demo, no real order was made."
+    },
+    "loc": {
+      "plate": "Plate 06 · Location and hours",
+      "title": "Workshop in Gajahmungkur, technicians around Semarang.",
+      "mapAlt": "Simple map: the Giman Service workshop on Jl. Gajahmungkur Raya",
+      "mapPin": "Giman Service",
+      "mapRoad": "Jl. Sampangan",
+      "mapRoad2": "Jl. Pandanaran",
+      "address": "Jl. Gajahmungkur Raya No. 28, Semarang 50232",
+      "hoursTitle": "Opening hours",
+      "hours": [
+        {
+          "day": "Monday to Friday",
+          "time": "07.30 to 17.00"
+        },
+        {
+          "day": "Saturday",
+          "time": "07.30 to 15.00"
+        },
+        {
+          "day": "Sunday",
+          "time": "Closed",
+          "closed": true
+        }
+      ],
+      "team": [
+        {
+          "name": "Giman Suryadi",
+          "role": "Owner, motor and control board specialist"
+        },
+        {
+          "name": "Wawan Hartono",
+          "role": "Front loading technician"
+        },
+        {
+          "name": "Sekar Ayuningtyas",
+          "role": "Admin and scheduling"
+        }
+      ]
+    },
+    "faq": {
+      "plate": "Plate 07 · FAQ",
+      "title": "What people ask before they call",
+      "items": [
+        {
+          "q": "How soon does the technician arrive?",
+          "a": "Call before noon and we try to come the same day in zones A and B. Zone C is usually the next day."
+        },
+        {
+          "q": "Do you service every brand?",
+          "a": "Yes, as long as parts are still sold. If a part is discontinued, we tell you before you spend anything."
+        },
+        {
+          "q": "What if the machine is beyond repair?",
+          "a": "We only charge the Rp 50,000 inspection fee, and say plainly when the repair cost is close to a new machine."
+        },
+        {
+          "q": "How does the warranty work?",
+          "a": "30 days on replaced parts and labour, with the end date typed on the slip. It is void if the machine was flooded or opened by someone else."
+        },
+        {
+          "q": "Can I pay after the machine is tested?",
+          "a": "Yes. Pay in cash, by transfer, or QRIS once a full cycle runs normally in front of you."
+        },
+        {
+          "q": "What should I prepare?",
+          "a": "Empty the machine, have a socket ready, and note any error code or noise. It speeds up the check."
+        }
+      ]
+    },
+    "footer": {
+      "about": "Washing machine repair at your door in Semarang since 2011. Old parts always go back to the machine's owner.",
+      "visit": "Visit",
+      "hours": "Mon to Fri 07.30 to 17.00, Sat until 15.00",
+      "social": "Follow",
+      "insta": "Instagram: @gimanservice",
+      "fb": "Facebook: Giman Service Semarang",
+      "credit": "Template by"
+    },
+    "illo": {
+      "day": "DAYS",
+      "wash": "WASH",
+      "rinse": "RINSE",
+      "spin": "SPIN"
+    }
+  },
+  "auth": {
+    "backToSite": "Back to the website",
+    "backShort": "Website",
+    "demoNote": "Demo admin panel: sample data, no server. Sign in with anything.",
+    "plate": "Giman Service admin panel",
+    "step1": "Step 1 of 2",
+    "step2": "Step 2 of 2",
+    "changeRole": "Change role",
+    "noAccount": "No business account yet?",
+    "haveAccount": "Already have an account?",
+    "login": {
+      "title": "Who is signing in?",
+      "submit": "Enter the panel",
+      "link": "Sign in",
+      "ok": "Signed in (demo)."
+    },
+    "role": {
+      "owner": "Owner",
+      "ownerHint": "Email and password",
+      "admin": "Admin",
+      "adminHint": "6 digit PIN",
+      "tech": "Technician",
+      "techHint": "6 digit PIN, from a phone"
+    },
+    "pin": {
+      "who": "Staff name",
+      "label": "6 digit PIN",
+      "entered": "{n} of 6 digits entered",
+      "short": "The PIN must be 6 digits.",
+      "keypad": "PIN keypad",
+      "clear": "Clear all digits",
+      "back": "Delete one digit"
+    },
+    "forgot": {
+      "link": "Forgot password?",
+      "title": "Reset your password",
+      "submit": "Send link",
+      "sent": "A reset link was sent to {email} (demo).",
+      "back": "Back to sign in"
+    },
+    "register": {
+      "link": "Register a business",
+      "title": "Register",
+      "step": "Step {n} of 3",
+      "steps": "Registration steps",
+      "s1": "Business",
+      "s2": "Owner",
+      "s3": "Check",
+      "h1": "Which business are you registering?",
+      "h2": "Who is the owner?",
+      "h3": "Check, then register",
+      "biz": "Business name",
+      "city": "City",
+      "owner": "Owner name",
+      "agree": "I accept the terms of use.",
+      "submit": "Register",
+      "ok": "Business account created (demo)."
+    }
+  },
+  "dash": {
+    "title": "Cockpit today",
+    "newOrder": "New call",
+    "minutes": "{n} min",
+    "orderN": "{n} calls",
+    "callN": "{n} phone calls",
+    "weekN": "week {n}",
+    "dow": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat",
+      "Sun"
+    ],
+    "kpi": {
+      "title": "Today's numbers",
+      "metric": "Metric",
+      "today": "Today",
+      "delta": "Change since yesterday",
+      "trend": "14 day trend",
+      "orders": "Calls received",
+      "done": "Units finished",
+      "revenue": "Revenue",
+      "ticket": "Average slip",
+      "response": "Phone response",
+      "claims": "Warranty claims"
+    },
+    "revenue": {
+      "title": "Revenue, 30 days",
+      "now": "This period",
+      "prev": "Last period",
+      "aria": "Area chart of daily revenue over the last 30 days compared with the 30 days before"
+    },
+    "cal": {
+      "title": "Calls, 12 weeks",
+      "aria": "Calendar heatmap of calls per day over 12 weeks",
+      "legend": "Darker means busier"
+    },
+    "funnel": {
+      "title": "Phone call to payment",
+      "aria": "Funnel from incoming calls to paid",
+      "call": "Calls",
+      "booked": "Scheduled",
+      "visit": "Visited",
+      "service": "Repaired",
+      "paid": "Paid",
+      "rate": "{p}% of calls end up paid"
+    },
+    "codes": {
+      "title": "Fault codes",
+      "center": "calls",
+      "aria": "Donut chart of calls per fault code"
+    },
+    "parts": {
+      "title": "Top parts",
+      "aria": "Ranking of the most used parts"
+    },
+    "hours": {
+      "title": "Call hours",
+      "aria": "Heatmap of phone calls by day and hour"
+    },
+    "today": {
+      "title": "Next on the schedule"
+    }
+  },
+  "orders": {
+    "add": "New call",
+    "edit": "Edit call",
+    "search": "Search name, address, or call no.",
+    "capacity": "Capacity (kg)",
+    "zone": "Zone",
+    "filter": {
+      "allStatus": "All statuses",
+      "allType": "All types"
+    },
+    "col": {
+      "id": "Call no.",
+      "customer": "Customer",
+      "machine": "Machine",
+      "kode": "Code",
+      "schedule": "Visit time",
+      "tech": "Technician",
+      "status": "Status",
+      "estimate": "Estimate"
+    },
+    "strip": {
+      "status": "Call status",
+      "type": "Machine type",
+      "total": "calls",
+      "week": "Calls, 7 days"
+    }
+  },
+  "units": {
+    "add": "Log a repair",
+    "edit": "Edit repair log",
+    "search": "Search unit, owner, or part",
+    "timeline": "Unit history",
+    "returned": "Old part handed back",
+    "filter": {
+      "all": "All repairs"
+    },
+    "col": {
+      "date": "Date",
+      "unit": "Unit",
+      "owner": "Owner",
+      "action": "Repair",
+      "tech": "Technician",
+      "cost": "Cost",
+      "warranty": "Warranty"
+    },
+    "act": {
+      "dinamo": "Motor replaced",
+      "seal": "Seal replaced",
+      "pompa": "Drain pump replaced",
+      "modul": "Board replaced",
+      "belt": "Belt replaced",
+      "gearbox": "Gearbox replaced",
+      "selang": "Hose replaced",
+      "bearing": "Bearing replaced",
+      "timer": "Timer replaced"
+    },
+    "warranty": {
+      "on": "Active",
+      "off": "Expired"
+    },
+    "strip": {
+      "actions": "Most common repairs",
+      "warranty": "Warranty",
+      "records": "records",
+      "cost": "Cost per month",
+      "costUnit": "In thousand rupiah"
+    }
+  },
+  "parts": {
+    "add": "Add part",
+    "edit": "Edit part",
+    "search": "Search part or rack",
+    "restock": "Add 5 to stock",
+    "restocked": "Stock of {name} increased by 5.",
+    "allTypes": "All types",
+    "filter": {
+      "allCat": "All categories"
+    },
+    "col": {
+      "id": "Code",
+      "name": "Part",
+      "cat": "Category",
+      "type": "Machine type",
+      "stock": "Stock",
+      "min": "Minimum",
+      "price": "Sell price",
+      "rack": "Rack"
+    },
+    "cat": {
+      "motor": "Motors",
+      "mekanik": "Mechanical",
+      "listrik": "Electrical",
+      "air": "Water lines",
+      "modul": "Boards"
+    },
+    "state": {
+      "all": "All stock",
+      "ok": "Fine",
+      "low": "Running low",
+      "out": "Out"
+    },
+    "strip": {
+      "low": "Needs reordering",
+      "value": "Stock value (million Rp)",
+      "valueLabel": "value",
+      "state": "Stock condition"
+    }
+  },
+  "tarif": {
+    "add": "Add rate",
+    "edit": "Edit rate",
+    "search": "Search service",
+    "min": "{n} min",
+    "days": "{n} days",
+    "filter": {
+      "all": "All categories"
+    },
+    "col": {
+      "id": "Code",
+      "name": "Service",
+      "cat": "Category",
+      "minutes": "Duration",
+      "warranty": "Warranty"
+    },
+    "cat": {
+      "cek": "Inspection",
+      "bongkar": "Teardown",
+      "cuci": "Cleaning",
+      "part": "Part swap",
+      "setel": "Installation"
+    },
+    "strip": {
+      "cat": "Average per category",
+      "type": "Average per type",
+      "zone": "Travel fee",
+      "zoneUnit": "In thousand rupiah, zones A to C"
+    },
+    "item": {
+      "cek": "On-site inspection",
+      "bongkarTabung": "Drum teardown",
+      "cuciMesin": "Machine deep clean",
+      "kurasSaluran": "Drain line flush",
+      "dinamoPencuci": "Wash motor replacement",
+      "dinamoPengering": "Spin motor replacement",
+      "timer": "Timer replacement",
+      "gearbox": "Gearbox replacement",
+      "belt": "Belt replacement",
+      "selangInlet": "Inlet hose replacement",
+      "modul": "Control board replacement",
+      "pompaBuang": "Drain pump replacement",
+      "sealPintu": "Door seal replacement",
+      "bearing": "Drum bearing replacement",
+      "kapasitor": "Capacitor replacement",
+      "solenoid": "Solenoid valve replacement",
+      "kunciPintu": "Door lock replacement",
+      "karetDrain": "Drain rubber replacement",
+      "shock": "Shock absorber replacement",
+      "kakiMesin": "Machine feet replacement",
+      "sensorAir": "Water level sensor replacement",
+      "tombolPanel": "Button panel replacement",
+      "setelUlang": "Machine reset and levelling",
+      "pasangBaru": "New machine installation",
+      "pindahMesin": "Machine relocation",
+      "perbaikiBocor": "Leak repair",
+      "kabelSteker": "Cable and plug replacement"
+    }
+  },
+  "settings": {
+    "profile": "Business profile",
+    "notify": "Notifications",
+    "bizName": "Business name",
+    "open": "Opening time",
+    "close": "Closing time",
+    "note": "Note printed on the slip",
+    "n": {
+      "newOrder": "New service call",
+      "lowStock": "Part stock running low",
+      "warranty": "Warranty about to expire",
+      "daily": "Daily summary at 17.00"
+    }
+  },
+  "notfound": {
+    "title": "Page not found",
+    "text": "The address you opened does not exist at Giman Service.",
+    "cta": "Back to the homepage"
+  }
+}

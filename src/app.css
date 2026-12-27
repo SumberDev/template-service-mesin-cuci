@@ -1,0 +1,327 @@
+/*
+ * Token desain Giman Service. SATU-SATUNYA tempat mengganti warna & font template.
+ * QA membaca --color-primary* dan --color-accent*: hue OKLCH 190 sampai 300 (biru/ungu) DITOLAK.
+ * Semua hue di file ini berada di 0-185.
+ */
+@import 'tailwindcss';
+
+/* Font self-hosted: hanya subset latin + latin-ext (woff2 variabel). */
+@font-face {
+	font-family: 'Lora Variable';
+	font-style: normal;
+	font-display: swap;
+	font-weight: 400 700;
+	src: url('../node_modules/@fontsource-variable/lora/files/lora-latin-wght-normal.woff2') format('woff2-variations');
+	unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02C6, U+02DA, U+02DC, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215;
+}
+@font-face {
+	font-family: 'Lora Variable';
+	font-style: normal;
+	font-display: swap;
+	font-weight: 400 700;
+	src: url('../node_modules/@fontsource-variable/lora/files/lora-latin-ext-wght-normal.woff2') format('woff2-variations');
+	unicode-range: U+0100-02BA, U+1E00-1EFF, U+2020, U+20A0-20AB, U+20AD-20CF;
+}
+@font-face {
+	font-family: 'Lora Variable';
+	font-style: italic;
+	font-display: swap;
+	font-weight: 400 700;
+	src: url('../node_modules/@fontsource-variable/lora/files/lora-latin-wght-italic.woff2') format('woff2-variations');
+	unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02C6, U+02DA, U+02DC, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215;
+}
+@font-face {
+	font-family: 'Epilogue Variable';
+	font-style: normal;
+	font-display: swap;
+	font-weight: 100 900;
+	src: url('../node_modules/@fontsource-variable/epilogue/files/epilogue-latin-wght-normal.woff2') format('woff2-variations');
+	unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02C6, U+02DA, U+02DC, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215;
+}
+@font-face {
+	font-family: 'Epilogue Variable';
+	font-style: normal;
+	font-display: swap;
+	font-weight: 100 900;
+	src: url('../node_modules/@fontsource-variable/epilogue/files/epilogue-latin-ext-wght-normal.woff2') format('woff2-variations');
+	unicode-range: U+0100-02BA, U+1E00-1EFF, U+2020, U+20A0-20AB, U+20AD-20CF;
+}
+
+@custom-variant dark (&:where(.dark, .dark *));
+/* Aktif saat sidebar desktop diciutkan (atribut dipasang di <html> oleh theme-init.js & store ui). Pakai bersama lg: */
+@custom-variant sidebar-collapsed (&:where([data-sidebar='collapsed'] *));
+
+@theme {
+	--font-sans: 'Epilogue Variable', 'Helvetica Neue', Arial, ui-sans-serif, system-ui, sans-serif;
+	--font-display: 'Lora Variable', Georgia, 'Times New Roman', serif;
+	--font-mono: ui-monospace, 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace;
+
+	/* Primer: hijau matcha (hue 130) */
+	--color-primary-50: oklch(0.975 0.03 128);
+	--color-primary-100: oklch(0.95 0.06 128);
+	--color-primary-200: oklch(0.9 0.11 128);
+	--color-primary-300: oklch(0.84 0.14 128);
+	--color-primary-400: oklch(0.78 0.13 128);
+	--color-primary-500: oklch(0.68 0.12 130);
+	--color-primary-600: oklch(0.62 0.1 130);
+	--color-primary-700: oklch(0.48 0.1 130);
+	--color-primary-800: oklch(0.4 0.08 130);
+	--color-primary-900: oklch(0.33 0.06 130);
+	--color-primary-950: oklch(0.24 0.04 130);
+
+	/* Aksen: hojicha (hue 55) */
+	--color-accent-50: oklch(0.975 0.02 62);
+	--color-accent-100: oklch(0.94 0.04 62);
+	--color-accent-200: oklch(0.89 0.07 60);
+	--color-accent-300: oklch(0.82 0.09 58);
+	--color-accent-400: oklch(0.75 0.1 56);
+	--color-accent-500: oklch(0.7 0.08 55);
+	--color-accent-600: oklch(0.6 0.09 52);
+	--color-accent-700: oklch(0.5 0.08 50);
+	--color-accent-800: oklch(0.42 0.07 48);
+	--color-accent-900: oklch(0.35 0.06 46);
+	--color-accent-950: oklch(0.26 0.04 45);
+
+	--radius-card: 4px;
+}
+
+:root {
+	--page: oklch(0.965 0.025 105);
+	--surface: oklch(0.99 0.012 105);
+	--surface-2: oklch(0.925 0.035 105);
+	--line: oklch(0.22 0.03 130);
+	--line-soft: oklch(0.22 0.03 130 / 0.22);
+	--shadow-c: oklch(0.22 0.03 130);
+	--fg: oklch(0.22 0.03 130);
+	--muted: oklch(0.4 0.03 120);
+	--primary: oklch(0.42 0.1 130);
+	--primary-fg: oklch(0.98 0.02 105);
+	--primary-soft: oklch(0.9 0.08 128);
+	--primary-soft-fg: oklch(0.3 0.06 130);
+	--accent: oklch(0.7 0.08 55);
+	--accent-fg: oklch(0.22 0.03 130);
+	--ring: oklch(0.5 0.12 130);
+	--block-a: oklch(0.78 0.13 128);
+	--block-b: oklch(0.8 0.09 62);
+	--block-c: oklch(0.22 0.03 130);
+	--block-c-fg: oklch(0.96 0.02 105);
+	--ok: oklch(0.4 0.12 150);
+	--ok-soft: oklch(0.9 0.08 150);
+	--warn: oklch(0.42 0.1 75);
+	--warn-soft: oklch(0.92 0.09 90);
+	--bad: oklch(0.47 0.17 28);
+	--bad-soft: oklch(0.9 0.06 28);
+	--info: oklch(0.4 0.08 180);
+	--info-soft: oklch(0.9 0.05 180);
+	--c1: oklch(0.45 0.11 130);
+	--c2: oklch(0.66 0.12 55);
+	--c3: oklch(0.62 0.06 100);
+	--c4: oklch(0.38 0.05 60);
+	--c5: oklch(0.8 0.1 128);
+	--grid: oklch(0.22 0.03 130 / 0.14);
+}
+
+.dark {
+	--page: oklch(0.19 0.02 130);
+	--surface: oklch(0.25 0.025 130);
+	--surface-2: oklch(0.3 0.03 130);
+	--line: oklch(0.74 0.05 115);
+	--line-soft: oklch(0.74 0.05 115 / 0.28);
+	--shadow-c: oklch(0.5 0.07 125);
+	--fg: oklch(0.95 0.02 105);
+	--muted: oklch(0.77 0.03 110);
+	--primary: oklch(0.82 0.13 128);
+	--primary-fg: oklch(0.2 0.03 130);
+	--primary-soft: oklch(0.34 0.07 130);
+	--primary-soft-fg: oklch(0.92 0.08 128);
+	--accent: oklch(0.76 0.09 58);
+	--accent-fg: oklch(0.2 0.03 130);
+	--ring: oklch(0.82 0.13 128);
+	--block-a: oklch(0.34 0.07 130);
+	--block-b: oklch(0.37 0.06 58);
+	--block-c: oklch(0.13 0.02 130);
+	--block-c-fg: oklch(0.95 0.02 105);
+	--ok: oklch(0.82 0.13 150);
+	--ok-soft: oklch(0.32 0.07 150);
+	--warn: oklch(0.85 0.12 85);
+	--warn-soft: oklch(0.36 0.07 85);
+	--bad: oklch(0.8 0.12 28);
+	--bad-soft: oklch(0.34 0.08 28);
+	--info: oklch(0.82 0.09 180);
+	--info-soft: oklch(0.32 0.05 180);
+	--c1: oklch(0.82 0.13 128);
+	--c2: oklch(0.76 0.1 58);
+	--c3: oklch(0.7 0.06 100);
+	--c4: oklch(0.58 0.06 60);
+	--c5: oklch(0.5 0.08 130);
+	--grid: oklch(0.95 0.02 105 / 0.14);
+}
+
+@theme inline {
+	--color-page: var(--page);
+	--color-surface: var(--surface);
+	--color-surface-2: var(--surface-2);
+	--color-line: var(--line);
+	--color-line-soft: var(--line-soft);
+	--color-fg: var(--fg);
+	--color-muted: var(--muted);
+	--color-primary: var(--primary);
+	--color-primary-fg: var(--primary-fg);
+	--color-primary-soft: var(--primary-soft);
+	--color-primary-soft-fg: var(--primary-soft-fg);
+	--color-accent: var(--accent);
+	--color-accent-fg: var(--accent-fg);
+	--color-ring: var(--ring);
+	--color-block-a: var(--block-a);
+	--color-block-b: var(--block-b);
+	--color-block-c: var(--block-c);
+	--color-block-c-fg: var(--block-c-fg);
+	--color-ok: var(--ok);
+	--color-ok-soft: var(--ok-soft);
+	--color-warn: var(--warn);
+	--color-warn-soft: var(--warn-soft);
+	--color-bad: var(--bad);
+	--color-bad-soft: var(--bad-soft);
+	--color-info: var(--info);
+	--color-info-soft: var(--info-soft);
+}
+
+@layer base {
+	html {
+		-webkit-text-size-adjust: 100%;
+		text-rendering: optimizeLegibility;
+		scroll-padding-top: 5rem;
+	}
+	body {
+		@apply bg-page font-sans text-fg antialiased;
+	}
+	h1,
+	h2,
+	h3 {
+		font-family: var(--font-display);
+	}
+	:focus-visible {
+		outline: 3px solid var(--ring);
+		outline-offset: 2px;
+	}
+	::selection {
+		background: var(--color-primary-300);
+		color: var(--color-primary-950);
+	}
+	[hidden] {
+		display: none !important;
+	}
+	/* Kunci gulir halaman selama Modal (<dialog>) terbuka. */
+	html:has(dialog[open]) {
+		overflow: hidden;
+	}
+}
+
+@layer components {
+	/* Stiker: bingkai tebal + bayangan offset keras, tanpa blur. */
+	.sticker {
+		border: 3px solid var(--line);
+		border-radius: 4px;
+		background: var(--surface);
+		box-shadow: 5px 5px 0 var(--shadow-c);
+	}
+	.sticker-sm {
+		border: 2px solid var(--line);
+		border-radius: 4px;
+		background: var(--surface);
+		box-shadow: 3px 3px 0 var(--shadow-c);
+	}
+	@media (min-width: 640px) {
+		.sticker {
+			box-shadow: 7px 7px 0 var(--shadow-c);
+		}
+	}
+	/* Label teknis: huruf kapital kecil monospace berjarak lebar. */
+	.tek {
+		font-family: var(--font-mono);
+		font-size: 0.6875rem;
+		font-weight: 600;
+		letter-spacing: 0.14em;
+		text-transform: uppercase;
+		line-height: 1.3;
+	}
+	/* Kode keluhan: penanda khas (E11, E21, ...). */
+	.kode {
+		display: inline-flex;
+		align-items: center;
+		justify-content: center;
+		min-width: 2.75rem;
+		padding: 0.125rem 0.4rem;
+		border: 2px solid var(--line);
+		border-radius: 3px;
+		background: var(--surface);
+		color: var(--fg);
+		font-family: var(--font-mono);
+		font-size: 0.75rem;
+		font-weight: 700;
+		letter-spacing: 0.06em;
+		line-height: 1.4;
+		white-space: nowrap;
+	}
+	.num {
+		font-variant-numeric: tabular-nums;
+	}
+	/* Bidang warna penuh (kanvas per bagian) */
+	.band-a {
+		background: var(--block-a);
+		color: var(--fg);
+	}
+	.band-b {
+		background: var(--block-b);
+		color: var(--fg);
+	}
+	.band-c {
+		background: var(--block-c);
+		color: var(--block-c-fg);
+	}
+	/* Grid milimeter tipis untuk latar kertas teknis */
+	.kertas {
+		background-image:
+			linear-gradient(var(--grid) 1px, transparent 1px), linear-gradient(90deg, var(--grid) 1px, transparent 1px);
+		background-size: 24px 24px;
+	}
+	.scroll-x {
+		scrollbar-width: none;
+	}
+	.scroll-x::-webkit-scrollbar {
+		display: none;
+	}
+}
+
+@keyframes rise {
+	from {
+		opacity: 0;
+		transform: translateY(12px);
+	}
+	to {
+		opacity: 1;
+		transform: none;
+	}
+}
+
+/* Disembunyikan sebentar saat bahasa tersimpan bukan bahasa bawaan (sampai i18n aktif). Ada pengaman: tetap tampil setelah 1,2 dtk. */
+html[data-i18n-pending] body {
+	visibility: hidden;
+	animation: sd-reveal 0s linear 1.2s forwards;
+}
+@keyframes sd-reveal {
+	to {
+		visibility: visible;
+	}
+}
+
+@media (prefers-reduced-motion: reduce) {
+	*,
+	*::before,
+	*::after {
+		animation-duration: 0.01ms !important;
+		animation-iteration-count: 1 !important;
+		transition-duration: 0.01ms !important;
+		scroll-behavior: auto !important;
+	}
+}

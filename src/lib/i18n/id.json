@@ -1,0 +1,632 @@
+{
+  "brand": {
+    "name": "Giman",
+    "tag": "Service mesin cuci"
+  },
+  "meta": {
+    "title": "Giman Service: service mesin cuci panggilan di Semarang",
+    "description": "Giman Service, service mesin cuci panggilan di Semarang untuk top loading, front loading, dan 2 tabung. Ongkos cek Rp 50.000, garansi 30 hari tertulis, part lama dikembalikan ke pemilik."
+  },
+  "lang": {
+    "switch": "Ganti bahasa ke English"
+  },
+  "theme": {
+    "toDark": "Aktifkan mode gelap",
+    "toLight": "Aktifkan mode terang"
+  },
+  "a11y": {
+    "skipToContent": "Lewati ke konten utama",
+    "toggleSidebar": "Buka atau sembunyikan menu samping",
+    "closeMenu": "Tutup menu",
+    "sidebar": "Menu samping",
+    "mainNav": "Navigasi utama",
+    "breadcrumb": "Jejak halaman",
+    "notifications": "Notifikasi"
+  },
+  "nav": {
+    "kokpit": "Kokpit",
+    "lapangan": "Lapangan",
+    "gudang": "Gudang dan tarif",
+    "settings": "Pengaturan",
+    "dashboard": "Ringkasan",
+    "orders": "Order Panggilan",
+    "units": "Riwayat Unit",
+    "parts": "Stok Part",
+    "tarif": "Daftar Biaya",
+    "profile": "Profil usaha",
+    "home": "Beranda"
+  },
+  "navbar": {
+    "logout": "Keluar"
+  },
+  "action": {
+    "save": "Simpan",
+    "saveChanges": "Simpan perubahan",
+    "cancel": "Batal",
+    "close": "Tutup",
+    "edit": "Ubah",
+    "delete": "Hapus",
+    "back": "Kembali",
+    "next": "Lanjut"
+  },
+  "confirm": {
+    "deleteTitle": "Hapus data ini?",
+    "deleteText": "Data {item} akan dihapus dari daftar. Tindakan ini tidak dapat dibatalkan."
+  },
+  "toast": {
+    "saved": "Perubahan berhasil disimpan.",
+    "created": "Data baru berhasil ditambahkan.",
+    "updated": "Data berhasil diperbarui.",
+    "deleted": "Data berhasil dihapus."
+  },
+  "validation": {
+    "required": "Wajib diisi.",
+    "email": "Masukkan alamat email yang valid.",
+    "phone": "Masukkan nomor HP yang valid, mis. 0812-3300-2811.",
+    "minPassword": "Minimal {min} karakter.",
+    "positive": "Masukkan angka lebih dari nol.",
+    "agree": "Anda perlu menyetujui syarat penggunaan."
+  },
+  "form": {
+    "email": "Email",
+    "password": "Kata sandi",
+    "phone": "Nomor HP",
+    "address": "Alamat",
+    "showPassword": "Tampilkan kata sandi",
+    "hidePassword": "Sembunyikan kata sandi"
+  },
+  "table": {
+    "search": "Cari",
+    "empty": "Belum ada data yang cocok.",
+    "actions": "Aksi",
+    "pagination": "Halaman tabel",
+    "prev": "Halaman sebelumnya",
+    "next": "Halaman berikutnya",
+    "showing": "Menampilkan {from}-{to} dari {total}",
+    "na": "n/a"
+  },
+  "status": {
+    "baru": "Baru",
+    "dijadwalkan": "Terjadwal",
+    "dikerjakan": "Dikerjakan",
+    "selesai": "Selesai",
+    "batal": "Batal"
+  },
+  "machine": {
+    "top": "Top loading",
+    "front": "Front loading",
+    "twin": "2 tabung",
+    "kg": "{n} kg"
+  },
+  "kode": {
+    "title": "Kode keluhan",
+    "E11": "Air tidak masuk",
+    "E21": "Air tidak keluar",
+    "E31": "Tidak berputar",
+    "E41": "Pintu tidak mengunci",
+    "E51": "Bocor",
+    "E61": "Error modul"
+  },
+  "l": {
+    "nav": {
+      "promise": "Janji",
+      "price": "Tarif",
+      "reviews": "Ulasan",
+      "location": "Lokasi",
+      "faq": "Tanya jawab",
+      "cta": "Panggil teknisi",
+      "ctaShort": "Panggil",
+      "staff": "Masuk staf"
+    },
+    "hero": {
+      "plate": "Pelat 01 · Giman Service",
+      "since": "Buka sejak 2011, Semarang",
+      "kicker": "Service mesin cuci panggilan",
+      "h1a": "Part lama",
+      "h1b": "kembali ke tangan Anda.",
+      "visual": "Nota servis dari kertas melengkung, bergerak mengikuti kursor",
+      "lead": "Giman Service memperbaiki mesin cuci top loading, front loading, dan 2 tabung di rumah Anda, Semarang dan sekitarnya. Dinamo, belt, atau pompa yang kami ganti kami serahkan setelah selesai, lengkap dengan nomor nota.",
+      "cta": "Panggil teknisi",
+      "cta2": "Lihat tarif",
+      "strip": {
+        "hours": "Senin sampai Sabtu, mulai 07.30",
+        "check": "Ongkos cek Rp 50.000, dipotong bila lanjut servis",
+        "warranty": "Garansi 30 hari tertulis di nota"
+      }
+    },
+    "promise": {
+      "plate": "Pelat 02 · Janji bengkel",
+      "title": "Enam kebiasaan yang",
+      "titleEm": "kami tulis di nota.",
+      "prev": "Janji sebelumnya",
+      "next": "Janji berikutnya",
+      "rail": "Daftar janji bengkel. Geser ke samping atau pakai panah kiri dan kanan.",
+      "items": [
+        {
+          "title": "Part lama dibungkus, diberi nomor nota, diserahkan.",
+          "text": "Dinamo, belt, atau pompa yang kami ganti masuk kantong bernomor. Mau dibawa pulang atau dibuang, terserah Anda.",
+          "alt": "Roda gigi logam bekas dalam jarak dekat hitam putih"
+        },
+        {
+          "title": "Ongkos cek disebut sebelum obeng pertama.",
+          "text": "Rp 50.000, dan dipotong dari biaya servis kalau Anda lanjut. Kalau mesinnya sebaiknya diganti, kami bilang terus terang.",
+          "alt": "Mesin cuci front loading dengan pintu terbuka dan handuk di dalam drum"
+        },
+        {
+          "title": "Lantai dilapisi terpal sebelum mesin digeser.",
+          "text": "Sisa air di selang pasti ada. Terpal dan kain lap kami bawa sendiri, jadi lantai Anda tetap kering.",
+          "alt": "Drum mesin cuci front loading berisi handuk"
+        },
+        {
+          "title": "Garansi 30 hari, tertulis di nota.",
+          "text": "Bukan janji lisan. Tanggal berakhirnya diketik di nota yang sama dengan harga.",
+          "alt": "Nota dengan stempel garansi 30 hari"
+        },
+        {
+          "title": "Part asli atau biasa, kami sebut apa adanya.",
+          "text": "Dua-duanya ada, harganya dicatat terpisah, dan Anda yang memilih.",
+          "alt": "Montir memutar baut besar dengan kunci pas di samping mesin tua"
+        },
+        {
+          "title": "Satu siklus penuh jalan sebelum kami pamit.",
+          "text": "Cuci, bilas, peras. Kami tunggu sampai air keluar dan drum berhenti tanpa bunyi aneh.",
+          "alt": "Drum mesin cuci berputar dengan keterangan cuci, bilas, peras"
+        }
+      ]
+    },
+    "price": {
+      "plate": "Pelat 03 · Tarif",
+      "title": "Tarif ditulis sebelum bongkar, bukan sesudahnya.",
+      "tabs": "Pilih tipe mesin cuci",
+      "note": "Harga sudah termasuk jasa dan part biasa. Part asli pabrikan lebih mahal dan kami sebut dulu sebelum dipasang.",
+      "zones": "Ongkos datang",
+      "zoneA": "Radius 5 km: Gajahmungkur, Candisari, Semarang tengah",
+      "zoneB": "Radius 5 sampai 10 km: Banyumanik, Ngaliyan, Tembalang",
+      "zoneC": "Radius 10 sampai 20 km: Ungaran, Mijen, Demak kota",
+      "zoneNote": "Dua mesin dikerjakan sekali datang, ongkos datang dihitung sekali."
+    },
+    "reviews": {
+      "plate": "Pelat 04 · Kata pelanggan",
+      "title": "Ulasan pelanggan",
+      "photoAlt": "Mesin cuci koin berderet di sebuah laundry, satu pintunya terbuka",
+      "photoCap": "Kos-kosan dan laundry koin juga kami datangi, asal ada colokan dan tempat berdiri.",
+      "items": [
+        {
+          "quote": "Dinamo yang lama dikasih ke saya di kantong plastik, ada nomor notanya. Baru kali ini ada tukang service yang begitu.",
+          "name": "Bu Ratna",
+          "meta": "Top loading 8 kg, Pedurungan",
+          "kode": "E31"
+        },
+        {
+          "quote": "Seal pintunya robek sedikit. Pak Wawan tunjukkan robeknya dulu, baru diganti. Harganya sama persis dengan yang disebut di telepon.",
+          "name": "Pak Hendra",
+          "meta": "Front loading 7 kg, Banyumanik",
+          "kode": "E51"
+        },
+        {
+          "quote": "Mesin kos kami dua tabung, air buangnya mampet tiap bulan. Sekarang selangnya dibersihkan dan dites sampai kering sebelum mereka pulang.",
+          "name": "Ibu Intan",
+          "meta": "Kos 12 kamar, Tembalang",
+          "kode": "E21"
+        }
+      ]
+    },
+    "form": {
+      "plate": "Pelat 05 · Panggil teknisi",
+      "title": "Tulis keluhannya, kami telepon balik dalam satu jam kerja.",
+      "name": "Nama",
+      "phone": "Nomor HP",
+      "address": "Alamat lengkap",
+      "type": "Tipe mesin cuci",
+      "kode": "Keluhan",
+      "slot": {
+        "label": "Kapan teknisi bisa datang",
+        "today": "Hari ini, sore",
+        "tomorrow": "Besok pagi",
+        "saturday": "Sabtu ini"
+      },
+      "submit": "Kirim permintaan",
+      "demo": "Ini tampilan demo, data tidak dikirim ke mana pun.",
+      "sticker": "Mesin jalan normal lagi, part lama di tangan Anda.",
+      "toast": "Permintaan terkirim (demo).",
+      "doneTitle": "Permintaan diterima",
+      "doneText": "Teknisi akan menelepon {phone} untuk memastikan jadwal: {slot}. Ongkos cek Rp 50.000 baru ditagih setelah mesin diperiksa. Ini tampilan demo, belum ada pesanan sungguhan."
+    },
+    "loc": {
+      "plate": "Pelat 06 · Lokasi dan jam buka",
+      "title": "Bengkel di Gajahmungkur, teknisi keliling Semarang.",
+      "mapAlt": "Peta sederhana: bengkel Giman Service berada di Jl. Gajahmungkur Raya",
+      "mapPin": "Giman Service",
+      "mapRoad": "Jl. Sampangan",
+      "mapRoad2": "Jl. Pandanaran",
+      "address": "Jl. Gajahmungkur Raya No. 28, Semarang 50232",
+      "hoursTitle": "Jam buka",
+      "hours": [
+        {
+          "day": "Senin sampai Jumat",
+          "time": "07.30 sampai 17.00"
+        },
+        {
+          "day": "Sabtu",
+          "time": "07.30 sampai 15.00"
+        },
+        {
+          "day": "Minggu",
+          "time": "Libur",
+          "closed": true
+        }
+      ],
+      "team": [
+        {
+          "name": "Giman Suryadi",
+          "role": "Pemilik, spesialis dinamo dan modul"
+        },
+        {
+          "name": "Wawan Hartono",
+          "role": "Teknisi front loading"
+        },
+        {
+          "name": "Sekar Ayuningtyas",
+          "role": "Admin dan penjadwalan"
+        }
+      ]
+    },
+    "faq": {
+      "plate": "Pelat 07 · Tanya jawab",
+      "title": "Yang sering ditanyakan sebelum menelepon",
+      "items": [
+        {
+          "q": "Berapa lama teknisi sampai?",
+          "a": "Telepon sebelum jam 12.00, kami usahakan datang hari itu juga di zona A dan B. Zona C biasanya besok."
+        },
+        {
+          "q": "Apakah semua merek dilayani?",
+          "a": "Ya, asal part-nya masih ada di pasaran. Kalau part sudah tidak dijual, kami bilang sebelum Anda mengeluarkan biaya."
+        },
+        {
+          "q": "Kalau mesin sudah tidak layak diperbaiki?",
+          "a": "Kami hanya menagih ongkos cek Rp 50.000 dan menyebut terus terang bila biaya perbaikan mendekati harga mesin baru."
+        },
+        {
+          "q": "Bagaimana garansinya?",
+          "a": "30 hari untuk part dan jasa yang diganti, tanggal berakhirnya diketik di nota. Garansi gugur bila mesin terendam banjir atau sudah dibongkar orang lain."
+        },
+        {
+          "q": "Boleh bayar setelah mesin dites?",
+          "a": "Boleh. Bayar tunai, transfer, atau QRIS setelah satu siklus cuci berjalan normal di depan Anda."
+        },
+        {
+          "q": "Apa yang perlu saya siapkan?",
+          "a": "Kosongkan mesin dari cucian, sediakan colokan, dan catat kode error atau bunyi yang muncul. Itu mempercepat pemeriksaan."
+        }
+      ]
+    },
+    "footer": {
+      "about": "Service mesin cuci panggilan di Semarang sejak 2011. Part lama selalu kembali ke tangan pemilik mesin.",
+      "visit": "Datang",
+      "hours": "Sen sampai Jum 07.30 sampai 17.00, Sab sampai 15.00",
+      "social": "Ikuti",
+      "insta": "Instagram: @gimanservice",
+      "fb": "Facebook: Giman Service Semarang",
+      "credit": "Template oleh"
+    },
+    "illo": {
+      "day": "HARI",
+      "wash": "CUCI",
+      "rinse": "BILAS",
+      "spin": "PERAS"
+    }
+  },
+  "auth": {
+    "backToSite": "Kembali ke website",
+    "backShort": "Website",
+    "demoNote": "Panel admin demo: data contoh, tanpa server. Masuk dengan isian apa saja.",
+    "plate": "Panel admin Giman Service",
+    "step1": "Langkah 1 dari 2",
+    "step2": "Langkah 2 dari 2",
+    "changeRole": "Ganti peran",
+    "noAccount": "Belum punya akun usaha?",
+    "haveAccount": "Sudah punya akun?",
+    "login": {
+      "title": "Masuk sebagai siapa?",
+      "submit": "Masuk ke panel",
+      "link": "Masuk",
+      "ok": "Berhasil masuk (demo)."
+    },
+    "role": {
+      "owner": "Pemilik",
+      "ownerHint": "Email dan kata sandi",
+      "admin": "Admin",
+      "adminHint": "PIN 6 digit",
+      "tech": "Teknisi",
+      "techHint": "PIN 6 digit, dari HP"
+    },
+    "pin": {
+      "who": "Nama staf",
+      "label": "PIN 6 digit",
+      "entered": "{n} dari 6 digit terisi",
+      "short": "PIN harus 6 digit.",
+      "keypad": "Papan angka PIN",
+      "clear": "Hapus semua digit",
+      "back": "Hapus satu digit"
+    },
+    "forgot": {
+      "link": "Lupa kata sandi?",
+      "title": "Atur ulang kata sandi",
+      "submit": "Kirim tautan",
+      "sent": "Tautan atur ulang dikirim ke {email} (demo).",
+      "back": "Kembali ke halaman masuk"
+    },
+    "register": {
+      "link": "Daftarkan usaha",
+      "title": "Daftar",
+      "step": "Langkah {n} dari 3",
+      "steps": "Langkah pendaftaran",
+      "s1": "Usaha",
+      "s2": "Pemilik",
+      "s3": "Cek",
+      "h1": "Usaha apa yang didaftarkan?",
+      "h2": "Siapa pemiliknya?",
+      "h3": "Periksa lalu daftar",
+      "biz": "Nama usaha",
+      "city": "Kota",
+      "owner": "Nama pemilik",
+      "agree": "Saya setuju dengan syarat penggunaan.",
+      "submit": "Daftar",
+      "ok": "Akun usaha dibuat (demo)."
+    }
+  },
+  "dash": {
+    "title": "Kokpit hari ini",
+    "newOrder": "Order baru",
+    "minutes": "{n} mnt",
+    "orderN": "{n} order",
+    "callN": "{n} telepon",
+    "weekN": "minggu {n}",
+    "dow": [
+      "Sen",
+      "Sel",
+      "Rab",
+      "Kam",
+      "Jum",
+      "Sab",
+      "Min"
+    ],
+    "kpi": {
+      "title": "Angka hari ini",
+      "metric": "Metrik",
+      "today": "Hari ini",
+      "delta": "Selisih dari kemarin",
+      "trend": "Tren 14 hari",
+      "orders": "Order masuk",
+      "done": "Unit selesai",
+      "revenue": "Omzet",
+      "ticket": "Rata-rata nota",
+      "response": "Respons telepon",
+      "claims": "Klaim garansi"
+    },
+    "revenue": {
+      "title": "Omzet 30 hari",
+      "now": "Periode ini",
+      "prev": "Periode lalu",
+      "aria": "Grafik area omzet harian 30 hari terakhir dibandingkan 30 hari sebelumnya"
+    },
+    "cal": {
+      "title": "Order 12 minggu",
+      "aria": "Kalender panas jumlah order per hari selama 12 minggu",
+      "legend": "Makin pekat makin ramai"
+    },
+    "funnel": {
+      "title": "Telepon sampai bayar",
+      "aria": "Corong dari telepon masuk sampai dibayar",
+      "call": "Telepon",
+      "booked": "Terjadwal",
+      "visit": "Datang",
+      "service": "Dikerjakan",
+      "paid": "Dibayar",
+      "rate": "{p}% telepon berakhir dibayar"
+    },
+    "codes": {
+      "title": "Kode keluhan",
+      "center": "order",
+      "aria": "Donat komposisi order per kode keluhan"
+    },
+    "parts": {
+      "title": "Part terlaris",
+      "aria": "Peringkat part paling banyak dipakai"
+    },
+    "hours": {
+      "title": "Jam telepon",
+      "aria": "Peta panas jumlah telepon per hari dan jam"
+    },
+    "today": {
+      "title": "Jadwal terdekat"
+    }
+  },
+  "orders": {
+    "add": "Order baru",
+    "edit": "Ubah order",
+    "search": "Cari nama, alamat, atau no. order",
+    "capacity": "Kapasitas (kg)",
+    "zone": "Zona",
+    "filter": {
+      "allStatus": "Semua status",
+      "allType": "Semua tipe"
+    },
+    "col": {
+      "id": "No. order",
+      "customer": "Pelanggan",
+      "machine": "Mesin",
+      "kode": "Kode",
+      "schedule": "Jadwal datang",
+      "tech": "Teknisi",
+      "status": "Status",
+      "estimate": "Estimasi"
+    },
+    "strip": {
+      "status": "Status order",
+      "type": "Tipe mesin",
+      "total": "order",
+      "week": "Order 7 hari"
+    }
+  },
+  "units": {
+    "add": "Catat servis",
+    "edit": "Ubah catatan servis",
+    "search": "Cari unit, pemilik, atau part",
+    "timeline": "Riwayat unit",
+    "returned": "Part lama dikembalikan",
+    "filter": {
+      "all": "Semua tindakan"
+    },
+    "col": {
+      "date": "Tanggal",
+      "unit": "Unit",
+      "owner": "Pemilik",
+      "action": "Tindakan",
+      "tech": "Teknisi",
+      "cost": "Biaya",
+      "warranty": "Garansi"
+    },
+    "act": {
+      "dinamo": "Ganti dinamo",
+      "seal": "Ganti seal",
+      "pompa": "Ganti pompa buang",
+      "modul": "Ganti modul",
+      "belt": "Ganti belt",
+      "gearbox": "Ganti gearbox",
+      "selang": "Ganti selang",
+      "bearing": "Ganti bearing",
+      "timer": "Ganti timer"
+    },
+    "warranty": {
+      "on": "Aktif",
+      "off": "Habis"
+    },
+    "strip": {
+      "actions": "Tindakan terbanyak",
+      "warranty": "Garansi",
+      "records": "catatan",
+      "cost": "Biaya per bulan",
+      "costUnit": "Dalam ribu rupiah"
+    }
+  },
+  "parts": {
+    "add": "Tambah part",
+    "edit": "Ubah part",
+    "search": "Cari part atau rak",
+    "restock": "Tambah 5 stok",
+    "restocked": "Stok {name} bertambah 5.",
+    "allTypes": "Semua tipe",
+    "filter": {
+      "allCat": "Semua kategori"
+    },
+    "col": {
+      "id": "Kode",
+      "name": "Part",
+      "cat": "Kategori",
+      "type": "Tipe mesin",
+      "stock": "Stok",
+      "min": "Minimum",
+      "price": "Harga jual",
+      "rack": "Rak"
+    },
+    "cat": {
+      "motor": "Motor",
+      "mekanik": "Mekanik",
+      "listrik": "Kelistrikan",
+      "air": "Saluran air",
+      "modul": "Modul"
+    },
+    "state": {
+      "all": "Semua stok",
+      "ok": "Aman",
+      "low": "Menipis",
+      "out": "Habis"
+    },
+    "strip": {
+      "low": "Perlu dipesan",
+      "value": "Nilai stok (juta Rp)",
+      "valueLabel": "nilai",
+      "state": "Kondisi stok"
+    }
+  },
+  "tarif": {
+    "add": "Tambah tarif",
+    "edit": "Ubah tarif",
+    "search": "Cari layanan",
+    "min": "{n} mnt",
+    "days": "{n} hari",
+    "filter": {
+      "all": "Semua kategori"
+    },
+    "col": {
+      "id": "Kode",
+      "name": "Layanan",
+      "cat": "Kategori",
+      "minutes": "Durasi",
+      "warranty": "Garansi"
+    },
+    "cat": {
+      "cek": "Pemeriksaan",
+      "bongkar": "Bongkar",
+      "cuci": "Pembersihan",
+      "part": "Ganti part",
+      "setel": "Pemasangan"
+    },
+    "strip": {
+      "cat": "Rata-rata per kategori",
+      "type": "Rata-rata per tipe",
+      "zone": "Ongkos datang",
+      "zoneUnit": "Dalam ribu rupiah, zona A sampai C"
+    },
+    "item": {
+      "cek": "Pemeriksaan di tempat",
+      "bongkarTabung": "Bongkar tabung",
+      "cuciMesin": "Cuci mesin cuci",
+      "kurasSaluran": "Kuras saluran buang",
+      "dinamoPencuci": "Ganti dinamo pencuci",
+      "dinamoPengering": "Ganti dinamo pengering",
+      "timer": "Ganti timer",
+      "gearbox": "Ganti gearbox",
+      "belt": "Ganti belt",
+      "selangInlet": "Ganti selang inlet",
+      "modul": "Ganti PCB modul",
+      "pompaBuang": "Ganti pompa buang",
+      "sealPintu": "Ganti seal pintu",
+      "bearing": "Ganti bearing tabung",
+      "kapasitor": "Ganti kapasitor",
+      "solenoid": "Ganti katup solenoid",
+      "kunciPintu": "Ganti kunci pintu",
+      "karetDrain": "Ganti karet drain",
+      "shock": "Ganti shock absorber",
+      "kakiMesin": "Ganti kaki mesin",
+      "sensorAir": "Ganti sensor level air",
+      "tombolPanel": "Ganti panel tombol",
+      "setelUlang": "Setel ulang mesin",
+      "pasangBaru": "Pasang mesin baru",
+      "pindahMesin": "Pindah mesin",
+      "perbaikiBocor": "Perbaiki kebocoran",
+      "kabelSteker": "Ganti kabel dan steker"
+    }
+  },
+  "settings": {
+    "profile": "Profil usaha",
+    "notify": "Notifikasi",
+    "bizName": "Nama usaha",
+    "open": "Jam buka",
+    "close": "Jam tutup",
+    "note": "Catatan di nota",
+    "n": {
+      "newOrder": "Order panggilan baru",
+      "lowStock": "Stok part menipis",
+      "warranty": "Garansi hampir habis",
+      "daily": "Ringkasan harian pukul 17.00"
+    }
+  },
+  "notfound": {
+    "title": "Halaman tidak ditemukan",
+    "text": "Alamat yang Anda buka tidak ada di Giman Service.",
+    "cta": "Kembali ke beranda"
+  }
+}
